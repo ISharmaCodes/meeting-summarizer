@@ -246,41 +246,6 @@ Discussion points
 Unresolved issues
 Full transcript
 
-
-## Project Structure
-
-meeting-summarizer/
-│
-├── backend/
-│   ├── app/
-│   │   ├── api/
-│   │   ├── models/
-│   │   ├── services/
-│   │   │   ├── transcription.py
-│   │   │   └── summarization.py
-│   │   ├── config.py
-│   │   └── main.py
-│   │
-│   ├── tests/
-│   └── requirements.txt
-│
-├── frontend/
-│   ├── src/
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   └── index.css
-│   └── package.json
-│
-├── docs/
-│   └── architecture.md
-│
-├── sample_audio/
-├── screenshots/
-├── .env.example
-├── .gitignore
-└── README.md
-
-
 ## Local Setup  
 
 Prerequisites
