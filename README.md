@@ -110,8 +110,7 @@ Structured Meeting Report
       +---- Unresolved Issues
       +---- Transcript
 
-      
-
+  ```    
 ## API
 
 ### GET `/`
@@ -145,12 +144,12 @@ Example response structure:
     "unresolved_issues": []
   }
 }
-
-### AI Processing Pipeline
+```
+## AI Processing Pipeline
 
 The application uses a two-stage AI pipeline.
 
-Stage 1: Automatic Speech Recognition
+### Stage 1: Automatic Speech Recognition
 
 The uploaded audio is sent to Groq-hosted Whisper for transcription.
 
@@ -161,7 +160,8 @@ Whisper ASR
       |
       v
 Transcript
-Stage 2: Meeting Analysis
+
+### Stage 2: Meeting Analysis
 
 The generated transcript is passed to an LLM for structured meeting analysis.
 
@@ -180,7 +180,7 @@ Structured Meeting Analysis
       +--- Unresolved Issues
 
 
-### Prompt Design
+## Prompt Design
 
 The LLM prompt is designed to produce factual and action-oriented meeting
 analysis rather than a generic summary.
@@ -201,7 +201,7 @@ This structured approach allows the frontend to display each category
 independently and reduces ambiguity when processing the model response.
 
 
-### Validation and Error Handling
+## Validation and Error Handling
 
 The backend performs server-side validation before processing an uploaded
 file.
@@ -216,14 +216,14 @@ Empty transcription
 Transcription failure
 LLM processing failure
 
-Supported audio formats:
+### Supported audio formats:
 
 MP3
 WAV
 M4A
 WebM
 
-Maximum upload size:
+### Maximum upload size:
 
 25 MB
 
@@ -247,7 +247,7 @@ Unresolved issues
 Full transcript
 
 
-### Project Structure
+## Project Structure
 
 meeting-summarizer/
 │
@@ -281,7 +281,7 @@ meeting-summarizer/
 └── README.md
 
 
-### Local Setup  
+## Local Setup  
 
 Prerequisites
 Python 3.10+
@@ -333,7 +333,7 @@ Frontend:
 http://localhost:5173
 
 
-### Testing
+## Testing
 
 The application was tested using: Successful Processing
 
@@ -353,15 +353,15 @@ Structured Results
       v
 Word Report Export
 
-#Invalid File
+### Invalid File
 
 Unsupported file formats are rejected by the backend.
 
-# Empty File
+### Empty File
 
 Empty uploads are rejected before processing.
 
-# File Size
+### File Size
 
 Files exceeding the 25 MB limit are rejected.
 
@@ -374,7 +374,7 @@ Generated meeting analysis
 Decisions and discussion points
 Word report export
 
-### Limitations
+## Limitations
 
 Transcription quality depends on audio quality, background noise, and
 speaker clarity.
@@ -384,7 +384,7 @@ processing.
 The current version processes one meeting at a time.
 Meeting recordings are not permanently stored.
 
-### Future Improvements
+## Future Improvements
 
 Potential future improvements include:
 
@@ -401,7 +401,7 @@ Architecture
 
 Detailed system architecture and processing flow are documented in: System Architecture
 
-### DEMO
+## Demo
 
 A short demonstration video shows the complete workflow:
 
@@ -416,7 +416,7 @@ View transcript and structured analysis
       v
 Export Word report
 
-### Security
+## Security
 
 API credentials are stored using environment variables and are excluded
 from version control.
@@ -426,6 +426,6 @@ The .env file is not committed to the repository.
 Uploaded audio files are stored temporarily during processing and deleted
 after processing is complete.
 
-### License
+## License
 
 This project was developed as part of a technical assignment.
